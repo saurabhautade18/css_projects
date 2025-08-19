@@ -1,0 +1,33 @@
+
+Body{
+    background-image: url(Images/elephant-24722_1280.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100px;
+}
+.headi{
+  text-align: centre;
+  font-size: 50px;
+  color: rgb(250, 215, 242);
+  padding-top: 20px;
+  padding-left: 350px;
+}
+
+.para{
+    padding-left: 20px;
+    padding-top: 30px ;
+    padding-right: 20px;
+    font-size: 30px;
+    color: black;
+    background-color:rgb(191 188 107 / 22%);
+    display: inline;
+    
+
+
+}
+
+.ele{
+    padding-left: 900px;
+    height: 200px;
+    width: 350px;
+}

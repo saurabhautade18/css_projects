@@ -1,0 +1,38 @@
+
+
+.simple-animation{
+    height: 250px;
+    width: 250px;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: animo;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    animation-duration:3s;
+    animation-direction:alternate;
+    
+}
+
+@keyframes animo{
+    0%{
+        background-color: yellow;
+        left:0px;
+        top:10px;
+
+    }
+
+    50%{
+       
+        
+        transform: translate(150px 300px) ;
+    }
+
+    
+    100%{
+        background-color: pink;
+        left: 50px;
+        top:500px;
+    }
+}

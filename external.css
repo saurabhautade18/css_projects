@@ -1,0 +1,154 @@
+
+h2{
+    font-family: 'Times New Roman', Times, serif;
+    color: aquamarine;
+}
+
+h3{
+    font-size: larger;
+    color: rgb(215, 250, 242);
+    background-color: brown;
+    display: flex;
+    display: inline-block;
+}
+.txt_trf_up{
+     
+     text-transform: uppercase;
+     text-align: center;
+
+}
+
+.txt_trf_lc{
+    text-transform:lowercase;
+    text-align: center;
+    text-decoration:dotted;
+}
+
+.txt_trf_cap{
+    text-transform: capitalize;
+    color-scheme: rgb(43, 226, 116);
+   
+    
+}
+.txt_centre{
+    text-align: center;
+}
+.txt_right{
+    text-align:center;
+ 
+}
+
+.txt_decor{
+    text-decoration: underline;
+    text-decoration-color: brown;
+}
+
+.txt_thr{
+    text-decoration: line-through;
+}
+
+.txt_th{
+    text-decoration: underline overline line-through ;
+    color:rgb(42, 165, 128);
+    text-decoration-color: black;
+    font-size: xx-large ;
+    
+}
+
+.txt_decor{
+    text-indent: 40px;
+    line-height: 35px;
+}
+.lett_spa{
+ letter-spacing: 6px;
+}
+
+.word_spa{
+    word-spacing: 15px;
+    font-size: 15px;
+    color: black;
+    background-color: bisque;
+}
+
+.responsive-img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    
+}
+
+
+
+.brd{
+    height: 200px;
+    width: 200px;
+    border-radius: 50px 50px 50px 50px;
+    border: 8px solid;
+    border-color: orange black green red;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    margin: 0px 10px 0px 40px;
+    overflow: hidden;
+    display: inline block;
+    
+    
+}
+
+.pad {
+    height: 200px;
+    width: 200px;
+    border-radius: 50px 50px 50px 50px;
+    border: 5px solid;
+    border-color: orange black green red;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    padding: 20px 5px 15px 30px;
+    margin: 10px 0px 0px 100px;
+    overflow: hidden;
+    display: inline block;
+     
+}
+.high{
+    height: 400px;
+    width: 400px;
+    display: flex;
+    margin:100px
+}
+
+.gradient{
+    width: 300px;
+  height: 180px;
+  background: linear-gradient(
+    to bottom, 
+    #FF9933 0%, 
+    #FF9933 33.33%, 
+    #FFFFFF 33.33%, 
+    #FFFFFF 66.66%, 
+    #138808 66.66%, 
+    #138808 100%
+  );
+  border: 1px solid #000;
+  margin: 0px 0px 100px 450px;
+}
+
+.ak{
+    height:90px;
+    width: 90px;
+    margin: 50px 50px 0px 105px;
+    
+}
+
+.conical{
+    height: 350px;
+   
+    margin: 10px 50px 50px 50px;
+background: conic-gradient(
+  from 90deg,
+  orange 0deg 120deg,
+  red 120deg 240deg,
+  green 240deg 360deg
+);
+   border: 1px solid #000;
+}
+
+
+

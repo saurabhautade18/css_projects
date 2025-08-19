@@ -1,0 +1,41 @@
+
+.boxx{
+    width: 250px;
+    height: 100px;
+    background-color: red;
+    border: 2px solid white;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.box1{
+    position: static;
+    
+    left: 600px;
+}
+
+.box2{
+    position: relative;
+    left: 300px;
+
+   top: 500px;
+}
+
+.box3{
+    position: absolute;
+    top: 0px;
+
+    left: 450px;
+   
+}
+
+.box4{
+    position: fixed;
+    bottom: 0px;
+    right: 10px;
+}
+
+.box5{
+    position:sticky;
+     top: 0px;
+}
